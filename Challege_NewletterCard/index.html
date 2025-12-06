@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>FrontendPro Sandbox</title>
+    <meta charset="UTF-8" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- DO NOT import fonts here. Instead, use the 
+  @import directive in the styles.css file. -->
+  </head>
+
+  <body>
+    <div
+      class="flex flex-col justify-center items-center gap-1 bg-white shadow-lg shadow-gray-400 w-130 md:w-[580px] md:mx-auto mt-40 py-5 rounded-lg mx-6 px-6"
+    >
+      <h1 class="text-lg font-semibold mb-1">Level Up Your Frontend Skills</h1>
+      <p class="text-sm leading-tight">
+        will help you improve your Frontend development skills.
+      </p>
+      <p class="text-sm mt-1 leading-tight">
+        Sign up for our newsletter weekly coding challenges that
+      </p>
+
+      <div class="flex gap-2 w-full justify-center my-4">
+        <input
+          type="text"
+          id="input"
+          placeholder="Enter your Email Address"
+          class="px-3 py-2 w-3/4 border border-gray-300 bg-gray-100 text-black outline-none rounded-md focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+        />
+        <button
+          class="bg-black w-[120px] text-white rounded-md cursor-pointer hover:opacity-80 transition duration-300"
+          id="submit"
+        >
+          Subscribe
+        </button>
+      </div>
+      <div class="flex items-baseline gap-2">
+        <input type="checkbox" name="" id="" />
+        <span class="text-sm"
+          >By checking this box you aggree to receive our weekly newsletter
+          containing coding challenges, tips and other related content, You may
+          unsubscribe from the newsletter at any time
+        </span>
+      </div>
+    </div>
+    <!-- DON'T remove it -->
+    <script src="script.js"></script>
+  </body>
+</html>
